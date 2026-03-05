@@ -2,8 +2,6 @@ import os
 from transformers import GPT2Tokenizer, GPT2LMHeadModel
 from pathlib import Path
 
-# Your token — keep this private
-os.environ["HF_TOKEN"] = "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"
 
 model_id = "gpt2-xl"
 save_path = Path("./gpt2_xl_local")
